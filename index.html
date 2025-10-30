@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velocity Garage — Professional Automotive</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Velocity<span>Garage</span></a>
+      <nav class="main-nav" id="navMenu">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Drive Passion. Own Performance.</h1>
+          <p class="lead">Showroom & Hub otomotif profesional — review, katalog, dan layanan servis premium.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#gallery">Explore Gallery</a>
+            <a class="btn btn-outline" href="#contact">Contact Us</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="garasi.jpg" alt="Sport Car" />
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="features container">
+      <h2 class="section-title">Layanan Kami</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Showroom Premium</h3>
+          <p>Koleksi sportcar dan mobil eksklusif dengan inspeksi kualitas profesional.</p>
+        </article>
+        <article class="card">
+          <h3>Servis & Tuning</h3>
+          <p>Teknisi bersertifikat, tuning performa, dan perawatan berkala.</p>
+        </article>
+        <article class="card">
+          <h3>Consultation</h3>
+          <p>Konsultasi pembelian, trade-in, dan opsi pembiayaan.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery container">
+      <h2 class="section-title">Featured Gallery</h2>
+      <div class="gallery-grid" id="galleryGrid">
+        <figure class="gallery-item" data-title="NSX Type R" data-desc="High-performance sports coupe">
+          <img src="nsx.jpg" alt="NSX" />
+          <figcaption>NSX Type R</figcaption>
+        </figure>
+        <figure class="gallery-item" data-title="Silvia S15" data-desc="Compact drift legend">
+          <img src="silvia.jpg" alt="Silvia" />
+          <figcaption>Silvia S15</figcaption>
+        </figure>
+        <figure class="gallery-item" data-title="BMW F80 M3" data-desc="Modern performance sedan">
+          <img src="bmwm3.jpg" alt="BMW M3" />
+          <figcaption>BMW F80 M3</figcaption>
+        </figure>
+      </div>
+
+      <!-- Modal -->
+      <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+          <button class="modal-close">✕</button>
+          <img id="modalImg" src="" alt="Preview" />
+          <div class="modal-info">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2 class="section-title">Contact & Booking</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Nama</label>
+          <input type="text" id="name" name="name" placeholder="Nama lengkap" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="email@domain.com" required />
+
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tulis pesan atau permintaan test drive" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Kirim Pesan</button>
+        </form>
+
+        <aside class="contact-info">
+          <h3>Alamat</h3>
+          <p>Jl. Blok M Square, Jakarta</p>
+          <h3>Jam Operasional</h3>
+          <p>Senin - Sabtu, 09:00 - 18:00</p>
+          <h3>Telepon</h3>
+          <p>+62 812-3456-7890</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Velocity Garage. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Popup Success -->
+  <div id="popup" class="popup" aria-hidden="true">
+    <div class="popup-content">
+      <h3>✅ Pesan Berhasil Dikirim!</h3>
+      <p>Terima kasih, kami akan segera menghubungi Anda kembali.</p>
+      <button id="popupClose" class="btn btn-primary">Tutup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
